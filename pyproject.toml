@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "movie-as-code"
+version = "0.2.0"
+description = "Declarative AI short-film production pipeline with hard keyframe QA gates, xAI Grok Imagine & ComfyUI adapters, and zero-cost local FFmpeg assembly."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [{name = "ezragoodluck"}]
+keywords = ["ai-video", "storyboard", "grok-imagine", "comfyui", "ffmpeg", "short-film", "movie-as-code"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Video",
+]
+dependencies = []
+
+[project.optional-dependencies]
+imaging = ["pillow>=10.0.0"]
+dev = ["pytest>=8.0.0", "pillow>=10.0.0"]
+
+[project.scripts]
+movie-as-code = "movie_as_code.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,92 @@
+{
+  "schema_version": "1.0",
+  "project_id": "rainy_station_30s",
+  "title": "Last Train in the Rain",
+  "aspect_ratio": "9:16",
+  "fps": 24,
+  "target_duration_sec": 30.0,
+  "style_bible": {
+    "visual_style": "2.5D warm hand-painted anime cinema, soft rain reflections, golden tungsten station lamps",
+    "character_anchor": "Young woman in a cream trench coat, dark shoulder-length bob, carrying a clear umbrella and yellow canvas tote",
+    "lighting_baseline": "Dusk blue rain exterior contrasted with warm amber interior station light"
+  },
+  "audio": {
+    "bgm_gain": 0.22,
+    "loudnorm_lufs": -14.5,
+    "acestep": {
+      "tags": "warm acoustic piano, gentle rain ambience, soft lo-fi strings, healing cinematic 92 bpm",
+      "lyrics": "[Instrumental]\nSoft raindrops on station glass\nWarm lantern glow in twilight",
+      "duration": 30.0,
+      "bpm": 92,
+      "keyscale": "F major",
+      "language": "en"
+    }
+  },
+  "disclosure": {
+    "ai_generated": true,
+    "label": "Created with AI-assisted imagery and audio"
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "scene": "station_platform",
+      "duration_sec": 5.0,
+      "camera": "wide establishing, slow push-in",
+      "prompt": "2.5D hand-painted anime cinema, wide shot of a quiet suburban train platform at rainy dusk, young woman in a cream trench coat holding a clear umbrella and yellow canvas tote, warm amber lamps reflecting on wet tiles",
+      "continuity_ref": null,
+      "transition_in": "none",
+      "subtitle": "The 7:15 train was always late on Fridays."
+    },
+    {
+      "id": "shot_02",
+      "scene": "station_platform",
+      "duration_sec": 5.0,
+      "camera": "medium close-up, eye level",
+      "prompt": "Same young woman in cream trench coat with dark bob and yellow canvas tote looking down at raindrops beading on her clear umbrella, warm station light catching her eyelashes",
+      "continuity_ref": "shot_01",
+      "transition_in": "cut",
+      "subtitle": "She checked her watch, half hoping it would take longer."
+    },
+    {
+      "id": "shot_03",
+      "scene": "station_bench",
+      "duration_sec": 5.0,
+      "camera": "low angle, gentle pan right",
+      "prompt": "A small ginger tabby cat shaking rainwater off its paws under the wooden station bench beside her yellow canvas tote, warm amber backlight",
+      "continuity_ref": "shot_01",
+      "transition_in": "cut",
+      "subtitle": "Then someone else hurried in out of the rain."
+    },
+    {
+      "id": "shot_04",
+      "scene": "station_bench",
+      "duration_sec": 5.0,
+      "camera": "close-up, shallow depth of field",
+      "prompt": "Young woman in cream trench coat crouching gently to tilt her clear umbrella over the ginger tabby cat, soft smile, warm golden light, rain falling behind them",
+      "continuity_ref": "shot_02",
+      "end_frame_prompt": "Same crouching framing, ginger tabby cat resting calmly beneath the clear umbrella touching her sleeve, calm warm glow",
+      "transition_in": "cut",
+      "subtitle": "Plenty of room under one umbrella."
+    },
+    {
+      "id": "shot_05",
+      "scene": "station_platform",
+      "duration_sec": 5.0,
+      "camera": "medium tracking shot",
+      "prompt": "Headlights of the approaching commuter train illuminating the misty tracks in warm gold as the young woman in cream trench coat stands up smiling while the ginger cat watches safely from the bench",
+      "continuity_ref": "shot_01",
+      "transition_in": "fadeblack",
+      "subtitle": "Even a soaked week feels lighter when shared."
+    },
+    {
+      "id": "shot_06",
+      "scene": "train_window",
+      "duration_sec": 5.0,
+      "camera": "over-the-shoulder slow pull-back",
+      "prompt": "Inside the warm commuter train looking out through rain-streaked glass at the receding golden station platform and tiny silhouette of the ginger cat under the awning",
+      "continuity_ref": "shot_05",
+      "transition_in": "fadeblack",
+      "subtitle": "See you next Friday."
+    }
+  ]
+}
